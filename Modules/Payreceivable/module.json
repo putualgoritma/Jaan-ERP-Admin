@@ -1,0 +1,11 @@
+{
+    "name": "Payreceivable",
+    "alias": "payreceivable",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Payreceivable\\Providers\\PayreceivableServiceProvider"
+    ],
+    "files": []
+}

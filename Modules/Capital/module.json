@@ -1,0 +1,12 @@
+{
+    "name": "Capital",
+    "alias": "capital",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Capital\\Providers\\CapitalServiceProvider",
+        "Modules\\Capital\\Providers\\EventServiceProvider"
+    ],
+    "files": []
+}

@@ -1,0 +1,11 @@
+{
+    "name": "Trades",
+    "alias": "trades",
+    "description": "",
+    "keywords": [],
+    "priority": 0,
+    "providers": [
+        "Modules\\Trades\\Providers\\TradesServiceProvider"
+    ],
+    "files": []
+}
